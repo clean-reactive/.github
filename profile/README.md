@@ -56,6 +56,8 @@ lines.
   them.
 - [Development Methodology](https://github.com/clean-reactive/documentation/blob/main/docs/methodology.md) -
   how features are built.
+- [Agent skills](https://github.com/clean-reactive/skills) -
+  teach coding agents the architecture and how to review code against it.
 
 ## Samples
 

@@ -33,6 +33,19 @@ replacing it.
   reimplementing units against the same diagram using platform-specific tools
   and libraries.
 
+## Architecture as harness
+
+AI agents write code fast. Without structure, that speed turns into a ball of
+mud. The architecture works as a harness for AI-assisted development: it keeps
+the codebase in shape over time, and it lets an agent operate on units, not
+lines.
+
+![One model for developer and AI agent](./images/harness-one-model.png)
+
+![AI writes the code. Architecture keeps its shape.](./images/harness-growth-over-time.png)
+
+![AI operates on units, not lines](./images/harness-units-not-lines.png)
+
 ## What's here
 
 - [Introduction](https://github.com/clean-reactive/documentation/blob/main/docs/introduction.md) -
